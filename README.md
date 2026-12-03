@@ -1,12 +1,12 @@
-# 🚀 ID-Genix: AI Tech Portal & Portfolio
+# 🚀 : AI Tech Portal & Portfolio
 
 
-**ID-Genix** is a professional full-stack platform designed to showcase AI-driven solutions and high-tier tech services. This project emphasizes modern UI/UX principles, specifically **Glassmorphism**, integrated with a robust Python backend.
+**CtrlZ** is a professional full-stack platform designed to showcase AI-driven solutions and high-tier tech services. This project emphasizes modern UI/UX principles, specifically **Glassmorphism**, integrated with a robust Python backend.
 
 ---
 
 ## 🌐 Live Production
-The platform is fully deployed and accessible at: **(https://genix-id.com/)**
+The platform is fully deployed and accessible at: **(/)**
 
 ## 🛠 Tech Stack
 * **Backend:** Python (Flask/Django) with SQLAlchemy ORM.
